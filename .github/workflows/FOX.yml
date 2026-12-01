@@ -20,11 +20,11 @@ on:
       DEVICE_TREE:
         description: 'OrangeFox Device Tree'
         required: true
-        default: 'https://github.com/ardrag0n/device_infinix_X6831'
+        default: 'https://github.com/SPEEDFIRE7/Recovery_Device-X6525B'
       DEVICE_TREE_BRANCH:
         description: 'OrangeFox Device Tree Branch'
         required: true
-        default: 'fox_12.1'
+        default: 'main'
       DEVICE_PATH:
         description: 'Specify your Device Path'
         required: true
@@ -46,7 +46,7 @@ on:
 jobs:
   build:
     name: Build OFR by ${{ github.actor }}
-    runs-on: ubuntu-latest
+    runs-on: namespace-profile-speed
     if: github.event.repository.owner.id == github.event.sender.id
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -56,9 +56,6 @@ jobs:
     - name: Checkout
       uses: actions/checkout@v3
               
-    - name: Clean-up
-      uses: rokibhasansagar/slimhub_actions@main
-
     - name: Swap Space
       uses: pierotofy/set-swap-space@master
       with:
