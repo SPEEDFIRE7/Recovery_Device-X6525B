@@ -74,13 +74,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES_DEBUG += \
     update_engine_client
 
-PRODUCT_PACKAGES += \
-    otapreopt_script \
-    cppreopts.sh \
-    update_engine \
-    update_verifier \
-    update_engine_sideload
-
 # HACK: Set vendor patch level
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.bootimage.build.date.utc=0 \
@@ -94,8 +87,7 @@ PRODUCT_EXTRA_RECOVERY_KEYS += \
 
 # MTK plpath utils
 PRODUCT_PACKAGES += \
-    mtk_plpath_utils \
-    mtk_plpath_utils.recovery
+    mtk_plpath_utils
 
 # Recovery modules
 TARGET_RECOVERY_DEVICE_MODULES += \
